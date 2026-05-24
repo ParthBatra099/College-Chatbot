@@ -1,0 +1,333 @@
+{
+  "overall_score": 87.8125,
+  "overall_passed": 15,
+  "total_tests": 16,
+  "average_response_time": 0.002553895115852356,
+  "average_confidence": 0.9218749999999997,
+  "category_results": {
+    "basic_info": {
+      "avg_score": 97.33333333333333,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "scores": [
+        94.0,
+        99.0,
+        99.0
+      ]
+    },
+    "fee": {
+      "avg_score": 99.0,
+      "total_tests": 2,
+      "passed_tests": 2,
+      "scores": [
+        99.0,
+        99.0
+      ]
+    },
+    "placement": {
+      "avg_score": 92.0,
+      "total_tests": 2,
+      "passed_tests": 2,
+      "scores": [
+        99.0,
+        85.0
+      ]
+    },
+    "hostel": {
+      "avg_score": 59.0,
+      "total_tests": 2,
+      "passed_tests": 2,
+      "scores": [
+        79.0,
+        39.0
+      ]
+    },
+    "security": {
+      "avg_score": 69.0,
+      "total_tests": 2,
+      "passed_tests": 1,
+      "scores": [
+        84.0,
+        54.0
+      ]
+    },
+    "cutoff": {
+      "avg_score": 99.0,
+      "total_tests": 1,
+      "passed_tests": 1,
+      "scores": [
+        99.0
+      ]
+    },
+    "eligibility": {
+      "avg_score": 79.0,
+      "total_tests": 1,
+      "passed_tests": 1,
+      "scores": [
+        79.0
+      ]
+    },
+    "edge_cases": {
+      "avg_score": 99.0,
+      "total_tests": 3,
+      "passed_tests": 3,
+      "scores": [
+        99.0,
+        99.0,
+        99.0
+      ]
+    }
+  },
+  "source_distribution": {
+    "faiss": 1,
+    "quick_answer": 14,
+    "keyword_match": 1
+  },
+  "detailed_results": [
+    {
+      "query": "What is JIIT?",
+      "expected_keywords": [
+        "private",
+        "deemed",
+        "university",
+        "engineering"
+      ],
+      "actual_answer": "💻 JIIT (Jaypee Institute of Information Technology) is a private deemed university established in 2001 by the Jaypee Group. It is located in Noida, Sector-62, and is known for its strong engineering p...",
+      "confidence": 0.7,
+      "response_time": 0.03488302230834961,
+      "source": "faiss",
+      "passed": true,
+      "score": 94.0,
+      "errors": []
+    },
+    {
+      "query": "Where is JIIT located?",
+      "expected_keywords": [
+        "Noida",
+        "Sector-62",
+        "metro"
+      ],
+      "actual_answer": "💻 📍 Jaypee Institute of Information Technology, A-10, Sector-62, Noida, Uttar Pradesh - 201309\n\nNearest Metro: Noida Electronic City (Blue Line) - 500 meters",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "What is the address of JIIT?",
+      "expected_keywords": [
+        "A-10",
+        "Sector-62",
+        "Noida",
+        "201309"
+      ],
+      "actual_answer": "📍 Jaypee Institute of Information Technology, A-10, Sector-62, Noida, Uttar Pradesh - 201309\n\nNearest Metro: Noida Electronic City (Blue Line) - 500 meters",
+      "confidence": 0.95,
+      "response_time": 0.0009963512420654297,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "What is the BTech fee for CSE?",
+      "expected_keywords": [
+        "2.5",
+        "lakh",
+        "year"
+      ],
+      "actual_answer": "💰 **BTech CSE Fee at JIIT Noida:**\n\n• Tuition: INR 2.5 lakh per year\n• Total 4-year tuition: INR 10 lakhs\n• Hostel: INR 60,000 per semester\n• Mess: INR 40,000 per semester\n\n**Scholarships Available:**...",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "What is the hostel fee?",
+      "expected_keywords": [
+        "60,000",
+        "semester",
+        "mess"
+      ],
+      "actual_answer": "💰 🏠 **JIIT Hostel Details**\n\n**Hostel Fee:** INR 60,000 per semester + INR 40,000 mess fee\n\n**Room Sharing:**\n• 1st year: Triple sharing\n• 2nd year: Double sharing\n• 3rd/4th year: Single room (subject...",
+      "confidence": 0.95,
+      "response_time": 0.0009965896606445312,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "What is the average placement package?",
+      "expected_keywords": [
+        "8.5",
+        "LPA",
+        "CSE"
+      ],
+      "actual_answer": "💼 **Average Placement Package at JIIT:**\n\n• CSE: 12-15 LPA (94% placement)\n• IT: 9-11 LPA (90% placement)\n• ECE: 6-7 LPA (78% placement)\n• Overall: 8.5 LPA\n• Highest: 28 LPA (Amazon), 42 LPA (off-camp...",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "Which companies visit JIIT?",
+      "expected_keywords": [
+        "Amazon",
+        "Microsoft",
+        "Google"
+      ],
+      "actual_answer": "💻 Amazon, Microsoft, Google, Oracle, Deloitte, TCS, Infosys, Accenture.",
+      "confidence": 0.75,
+      "response_time": 0.0,
+      "source": "keyword_match",
+      "passed": true,
+      "score": 85.0,
+      "errors": []
+    },
+    {
+      "query": "Is hostel compulsory at JIIT?",
+      "expected_keywords": [
+        "compulsory",
+        "first-year",
+        "second year"
+      ],
+      "actual_answer": "🏠 **Is Hostel Compulsory at JIIT?**\n\nYes, hostel is **compulsory for all first-year BTech students** at JIIT Noida regardless of distance.\n\n**Hostel Fee:** INR 60,000 per semester + INR 40,000 mess fe...",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 79.0,
+      "errors": []
+    },
+    {
+      "query": "What are hostel timings?",
+      "expected_keywords": [
+        "7 PM",
+        "9 PM",
+        "curfew"
+      ],
+      "actual_answer": "🏠 **JIIT Hostel Details**\n\n**Hostel Fee:** INR 60,000 per semester + INR 40,000 mess fee\n\n**Room Sharing:**\n• 1st year: Triple sharing\n• 2nd year: Double sharing\n• 3rd/4th year: Single room (subject t...",
+      "confidence": 0.95,
+      "response_time": 0.0009965896606445312,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 39.0,
+      "errors": []
+    },
+    {
+      "query": "security",
+      "expected_keywords": [
+        "security",
+        "CCTV",
+        "guards",
+        "women"
+      ],
+      "actual_answer": "🔒 **JIIT Security & Safety Measures:**\n\n**Campus Security:**\n• 24/7 Security Guards at all entry/exit points\n• CCTV cameras across campus, corridors, parking areas\n• Biometric entry system in all host...",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 84.0,
+      "errors": []
+    },
+    {
+      "query": "Is JIIT safe for girls?",
+      "expected_keywords": [
+        "safe",
+        "girls",
+        "female guards",
+        "curfew"
+      ],
+      "actual_answer": "🔒 **JIIT Security & Safety Measures:**\n\n**Campus Security:**\n• 24/7 Security Guards at all entry/exit points\n• CCTV cameras across campus, corridors, parking areas\n• Biometric entry system in all host...",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": false,
+      "score": 54.0,
+      "errors": [
+        "female guards"
+      ]
+    },
+    {
+      "query": "What is the JEE cutoff for CSE?",
+      "expected_keywords": [
+        "15,000",
+        "18,000",
+        "General"
+      ],
+      "actual_answer": "📋 📊 **JEE Main Cutoff for CSE at JIIT Noida:**\n\n• General: 15,000 - 18,000\n• OBC: 22,000 - 25,000\n• SC: 50,000 - 55,000\n• ST: 70,000 - 75,000\n\n*Cutoffs are indicative and change every year based on JE...",
+      "confidence": 0.95,
+      "response_time": 0.0009965896606445312,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "What is the eligibility for BTech?",
+      "expected_keywords": [
+        "60%",
+        "PCM",
+        "JEE Main"
+      ],
+      "actual_answer": "📋 **BTech Eligibility Criteria at JIIT:**\n\n**Academic Qualification:**\n• 10+2 with PCM from recognized board\n• Minimum 60% aggregate for General/OBC\n• Minimum 55% aggregate for SC/ST\n\n**Entrance Exam:...",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 79.0,
+      "errors": []
+    },
+    {
+      "query": "address of jiit",
+      "expected_keywords": [
+        "A-10",
+        "Sector-62",
+        "Noida"
+      ],
+      "actual_answer": "📍 Jaypee Institute of Information Technology, A-10, Sector-62, Noida, Uttar Pradesh - 201309\n\nNearest Metro: Noida Electronic City (Blue Line) - 500 meters",
+      "confidence": 0.95,
+      "response_time": 0.0,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "whats the fee for cse",
+      "expected_keywords": [
+        "2.5",
+        "lakh",
+        "year"
+      ],
+      "actual_answer": "💰 **BTech CSE Fee at JIIT Noida:**\n\n• Tuition: INR 2.5 lakh per year\n• Total 4-year tuition: INR 10 lakhs\n• Hostel: INR 60,000 per semester\n• Mess: INR 40,000 per semester\n\n**Scholarships Available:**...",
+      "confidence": 0.95,
+      "response_time": 0.0009965896606445312,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    },
+    {
+      "query": "is hostel compulsory",
+      "expected_keywords": [
+        "compulsory",
+        "first-year"
+      ],
+      "actual_answer": "🏠 **Is Hostel Compulsory at JIIT?**\n\nYes, hostel is **compulsory for all first-year BTech students** at JIIT Noida regardless of distance.\n\n**Hostel Fee:** INR 60,000 per semester + INR 40,000 mess fe...",
+      "confidence": 0.95,
+      "response_time": 0.0009965896606445312,
+      "source": "quick_answer",
+      "passed": true,
+      "score": 99.0,
+      "errors": []
+    }
+  ]
+}

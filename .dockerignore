@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+.vscode
+.idea
+venv
+venv310
+*.log
+unknown_questions.json
+faiss_index/
+.DS_Store

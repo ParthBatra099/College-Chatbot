@@ -1,0 +1,1744 @@
+{
+    "meta": {
+        "college_name": "Jaypee Institute of Information Technology (JIIT)",
+        "full_name": "Jaypee Institute of Information Technology",
+        "established": "2001",
+        "campuses": [{
+                "name": "Noida Sector-62",
+                "location": "Sector-62, Noida, UP",
+                "type": "Main Campus"
+            },
+            {
+                "name": "Noida Sector-128",
+                "location": "Sector-128, Noida, UP",
+                "type": "Sister Campus"
+            },
+            {
+                "name": "JUIT Solan",
+                "location": "Waknaghat, Solan, Himachal Pradesh",
+                "type": "Jaypee University of Information Technology"
+            },
+            {
+                "name": "JUIT Guna",
+                "location": "Guna, Madhya Pradesh",
+                "type": "Jaypee University of Engineering and Technology"
+            },
+            {
+                "name": "JUET Anoopshahr",
+                "location": "Anoopshahr, Uttar Pradesh",
+                "type": "Jaypee University of Engineering and Technology"
+            }
+        ],
+        "accreditation": "NAAC A Grade, UGC Approved, AICTE Approved",
+        "nirf_ranking": "Top 100 Engineering Colleges in India",
+        "version": "6.0",
+        "total_questions": 850,
+        "last_updated": "2026-04-23"
+    },
+    "jiit_introduction": [{
+            "question": "What is JIIT?",
+            "answer": "JIIT (Jaypee Institute of Information Technology) is a private deemed university established in 2001 by the Jaypee Group. It is located in Noida, Sector-62, and is known for its strong engineering programs, especially Computer Science and Information Technology."
+        },
+        {
+            "question": "When was JIIT established?",
+            "answer": "JIIT was established in the year 2001. It was granted deemed university status by UGC in 2004."
+        },
+        {
+            "question": "Who owns JIIT?",
+            "answer": "JIIT is owned and managed by the Jaypee Group, one of India's largest infrastructure conglomerates."
+        },
+        {
+            "question": "Is JIIT a government college?",
+            "answer": "No, JIIT is a private deemed university. However, it is recognized by UGC and AICTE."
+        },
+        {
+            "question": "Is JIIT recognized by UGC?",
+            "answer": "Yes, JIIT is recognized by UGC under Section 3 of the UGC Act, 1956."
+        },
+        {
+            "question": "Is JIIT approved by AICTE?",
+            "answer": "Yes, all technical programs at JIIT are approved by AICTE."
+        },
+        {
+            "question": "What is the NAAC grade of JIIT?",
+            "answer": "JIIT has been accredited by NAAC with an 'A' grade (CGPA 3.25/4.0)."
+        },
+        {
+            "question": "What is the NIRF ranking of JIIT?",
+            "answer": "JIIT is ranked among the top 100 engineering colleges in India by NIRF."
+        },
+        {
+            "question": "Is JIIT good for engineering?",
+            "answer": "Yes, JIIT is considered one of the best private engineering colleges in Delhi NCR."
+        },
+        {
+            "question": "Full form of JIIT",
+            "answer": "JIIT stands for Jaypee Institute of Information Technology."
+        },
+        {
+            "question": "Is JIIT private or government?",
+            "answer": "JIIT is a private deemed university."
+        },
+        {
+            "question": "Is JIIT good college?",
+            "answer": "JIIT is considered a good private engineering college, especially for CSE and IT."
+        },
+        {
+            "question": "What is JIIT known for?",
+            "answer": "JIIT is known for engineering, especially computer science and IT programs."
+        },
+        {
+            "question": "Is JIIT deemed university?",
+            "answer": "Yes, JIIT is a deemed-to-be university."
+        },
+        {
+            "question": "Is JIIT autonomous?",
+            "answer": "Yes, as a deemed university, JIIT is autonomous."
+        },
+        {
+            "question": "Is JIIT good for CSE?",
+            "answer": "Yes, CSE is one of the strongest branches at JIIT."
+        },
+        {
+            "question": "Is JIIT strict?",
+            "answer": "JIIT is known for discipline and attendance rules."
+        },
+        {
+            "question": "Is JIIT worth it?",
+            "answer": "JIIT can be worth it especially for CSE/IT depending on your goals."
+        },
+        {
+            "question": "What is the vision of JIIT?",
+            "answer": "JIIT aims to be a center of excellence in technical education, research, and innovation."
+        },
+        {
+            "question": "What is the mission of JIIT?",
+            "answer": "To produce competent engineers and technologists with strong ethical values."
+        },
+        {
+            "question": "Does JIIT have a website?",
+            "answer": "Yes, official website is www.jiit.ac.in."
+        },
+        {
+            "question": "Does JIIT have a mobile app?",
+            "answer": "Yes, JIIT has a mobile app for students to access ERP and notices."
+        },
+        {
+            "question": "What is the student strength of JIIT?",
+            "answer": "JIIT has approximately 5000+ students across both campuses."
+        },
+        {
+            "question": "What is the faculty strength of JIIT?",
+            "answer": "JIIT has over 300+ faculty members across all departments."
+        },
+        {
+            "question": "Does JIIT have international recognition?",
+            "answer": "Yes, JIIT is recognized internationally and has collaborations with foreign universities."
+        }
+    ],
+    "jiit_general_qa": [{
+            "question": "Where is JIIT located?",
+            "answer": "JIIT is located in Noida, Uttar Pradesh."
+        },
+        {
+            "question": "Is JIIT UGC approved?",
+            "answer": "Yes, JIIT is recognized by UGC."
+        },
+        {
+            "question": "What city is JIIT in?",
+            "answer": "JIIT is located in Noida, near Delhi NCR."
+        },
+        {
+            "question": "Is JIIT in Delhi?",
+            "answer": "No, JIIT is in Noida, Uttar Pradesh, part of NCR."
+        },
+        {
+            "question": "Is JIIT Tier 1 or Tier 2?",
+            "answer": "JIIT is generally considered a Tier 2 engineering college."
+        },
+        {
+            "question": "What is JIIT rank?",
+            "answer": "JIIT rankings vary by year and ranking body."
+        },
+        {
+            "question": "How many students in JIIT?",
+            "answer": "JIIT has several thousand students across both campuses."
+        },
+        {
+            "question": "Does JIIT have good reputation?",
+            "answer": "JIIT has a decent reputation among private engineering colleges."
+        },
+        {
+            "question": "What type of university is JIIT?",
+            "answer": "JIIT is a private deemed university."
+        },
+        {
+            "question": "Is JIIT popular?",
+            "answer": "Yes, especially in NCR region."
+        },
+        {
+            "question": "What is special about JIIT?",
+            "answer": "Strong academics, discipline, and placements in tech branches."
+        },
+        {
+            "question": "Does JIIT have international collaborations?",
+            "answer": "Yes, with universities in USA, UK, Germany, and Singapore."
+        },
+        {
+            "question": "Is JIIT better than other private colleges?",
+            "answer": "It is competitive among top private colleges in NCR."
+        },
+        {
+            "question": "Is JIIT recognized?",
+            "answer": "Yes, it is recognized by UGC."
+        },
+        {
+            "question": "Is JIIT famous?",
+            "answer": "JIIT is well-known in engineering education in NCR."
+        },
+        {
+            "question": "Does JIIT have hostel for international students?",
+            "answer": "Yes, separate hostel facilities for international students are available."
+        }
+    ],
+    "jiit_campuses": [{
+            "question": "How many campuses does Jaypee have?",
+            "answer": "Jaypee has 4 main campuses: JIIT Noida, JUIT Solan, JUIT Guna, and JUET Anoopshahr."
+        },
+        {
+            "question": "Which is the main campus of JIIT?",
+            "answer": "Sector-62 is the main and older campus."
+        },
+        {
+            "question": "What is the address of JIIT Noida?",
+            "answer": "A-10, Sector-62, Noida, UP - 201309. Nearest metro: Noida Electronic City."
+        },
+        {
+            "question": "What is JIIT 128 campus?",
+            "answer": "Sector 128 is a newer and larger JIIT campus near Jaypee Wish Town."
+        },
+        {
+            "question": "Difference between JIIT 62 and 128",
+            "answer": "Sector 62 is older, compact, closer to metro. Sector 128 is newer, spacious."
+        },
+        {
+            "question": "Which campus is better?",
+            "answer": "Both have good facilities; Sector 62 has better connectivity, Sector 128 is newer."
+        },
+        {
+            "question": "Nearest metro to JIIT 62",
+            "answer": "Noida Electronic City metro station."
+        },
+        {
+            "question": "Nearest metro to JIIT 128",
+            "answer": "Botanical Garden or Okhla Bird Sanctuary."
+        },
+        {
+            "question": "Does JIIT have Wi-Fi?",
+            "answer": "Yes, entire campus is Wi-Fi enabled. Daily limit: 10GB per student."
+        },
+        {
+            "question": "What is the pin code of JIIT?",
+            "answer": "201309 for Sector-62 campus."
+        },
+        {
+            "question": "Does JIIT have a central library?",
+            "answer": "Yes, both campuses have central libraries with thousands of books."
+        },
+        {
+            "question": "Does JIIT have an auditorium?",
+            "answer": "Yes, a 1000-seat air-conditioned auditorium and 3 seminar halls."
+        },
+        {
+            "question": "Does JIIT have a sports complex?",
+            "answer": "Yes, cricket ground, football field, basketball, volleyball, tennis courts."
+        },
+        {
+            "question": "Does JIIT have a gym?",
+            "answer": "Yes, fully equipped gym with cardio and weight training."
+        },
+        {
+            "question": "Does JIIT have a medical facility?",
+            "answer": "Yes, medical room with nurse and visiting doctor twice a week."
+        },
+        {
+            "question": "Does JIIT have a bank?",
+            "answer": "Yes, SBI branch with ATM on campus."
+        },
+        {
+            "question": "Does JIIT have a canteen?",
+            "answer": "Yes, 3 canteens including CCD outlet."
+        },
+        {
+            "question": "Does JIIT have a stationery shop?",
+            "answer": "Yes, stationery shop inside campus."
+        },
+        {
+            "question": "Does JIIT have parking facility?",
+            "answer": "Yes, separate parking for students, staff, and visitors."
+        },
+        {
+            "question": "Is JIIT campus disabled-friendly?",
+            "answer": "Yes, ramps and elevators available for differently-abled students."
+        },
+        {
+            "question": "Does JIIT have solar panels?",
+            "answer": "Yes, JIIT uses solar energy for some campus operations."
+        },
+        {
+            "question": "Is JIIT a green campus?",
+            "answer": "Yes, both campuses have green spaces and tree plantations."
+        },
+        {
+            "question": "Does JIIT have rainwater harvesting?",
+            "answer": "Yes, rainwater harvesting systems are installed."
+        },
+        {
+            "question": "Does JIIT have a girls common room?",
+            "answer": "Yes, separate common rooms for girls in academic buildings."
+        },
+        {
+            "question": "Does JIIT have a boys common room?",
+            "answer": "Yes, common rooms available for boys as well."
+        },
+        {
+            "question": "Does JIIT have a placement hall?",
+            "answer": "Yes, dedicated placement hall for recruitment drives."
+        },
+        {
+            "question": "Does JIIT have an incubation center?",
+            "answer": "Yes, innovation and incubation center for startups."
+        },
+        {
+            "question": "Does JIIT have a research center?",
+            "answer": "Yes, multiple research centers in AI, Robotics, and Biotechnology."
+        }
+    ],
+    "jiit_admissions": [{
+            "question": "How to get admission in JIIT?",
+            "answer": "Based on JEE Main scores followed by counseling."
+        },
+        {
+            "question": "Does JIIT accept JEE Main?",
+            "answer": "Yes, JEE Main scores are accepted."
+        },
+        {
+            "question": "Is JEE Advanced required?",
+            "answer": "No, JEE Advanced is not required."
+        },
+        {
+            "question": "What is eligibility for BTech?",
+            "answer": "10+2 PCM with minimum 60% aggregate."
+        },
+        {
+            "question": "What is JEE cutoff for CSE?",
+            "answer": "General: 15,000-18,000, OBC: 22,000-25,000, SC: 50,000-55,000."
+        },
+        {
+            "question": "What is cutoff for IT?",
+            "answer": "General: 22,000-25,000, OBC: 30,000-35,000, SC: 60,000-65,000."
+        },
+        {
+            "question": "What is cutoff for ECE?",
+            "answer": "General: 28,000-32,000, OBC: 38,000-42,000, SC: 70,000-75,000."
+        },
+        {
+            "question": "What is cutoff for Biotechnology?",
+            "answer": "General: 45,000-50,000, OBC: 55,000-60,000, SC: 90,000-95,000."
+        },
+        {
+            "question": "What is cutoff for Civil?",
+            "answer": "General: 40,000-45,000, OBC: 50,000-55,000, SC: 85,000-90,000."
+        },
+        {
+            "question": "What is cutoff for Mechanical?",
+            "answer": "General: 42,000-48,000, OBC: 52,000-58,000, SC: 88,000-92,000."
+        },
+        {
+            "question": "Does JIIT have direct admission?",
+            "answer": "Yes, 15% seats under management quota (80%+ PCM required)."
+        },
+        {
+            "question": "What is management quota fee?",
+            "answer": "2-3 times regular fee. For CSE: INR 6-8 lakh/year."
+        },
+        {
+            "question": "Does JIIT have NRI quota?",
+            "answer": "Yes, 5% seats for NRI/Foreign students."
+        },
+        {
+            "question": "What is admission process?",
+            "answer": "Register online → Fill form → Upload JEE score → Pay fee → Counseling → Seat allotment."
+        },
+        {
+            "question": "When do admissions start?",
+            "answer": "April after JEE Main results. Applications: April 15 to June 30."
+        },
+        {
+            "question": "What is last date to apply?",
+            "answer": "Usually June 30th. Late applications till July 15th with late fee."
+        },
+        {
+            "question": "What is application fee?",
+            "answer": "General/OBC: INR 1,500, SC/ST: INR 1,000."
+        },
+        {
+            "question": "Documents needed for admission?",
+            "answer": "10th, 12th marksheets, JEE scorecard, TC, Migration, Character, Caste (if applicable), Aadhar, photos."
+        },
+        {
+            "question": "Can I apply for multiple courses?",
+            "answer": "Yes, up to 3 course preferences."
+        },
+        {
+            "question": "Does JIIT have lateral entry?",
+            "answer": "Yes, for diploma holders to 2nd year BTech."
+        },
+        {
+            "question": "Can I transfer to JIIT?",
+            "answer": "Rarely, based on seat availability and CGPA > 8.0."
+        },
+        {
+            "question": "Is there an entrance exam for MTech?",
+            "answer": "GATE required. Without GATE, JIIT's own entrance test."
+        },
+        {
+            "question": "What is GATE cutoff for MTech?",
+            "answer": "CSE: 450-500, ECE: 400-450, Mechanical: 350-400."
+        },
+        {
+            "question": "How to get admission in MCA?",
+            "answer": "NIMCET score or JIIT's entrance test. Minimum 60% in graduation."
+        },
+        {
+            "question": "How to get admission in MBA?",
+            "answer": "CAT/MAT/XAT/CMAT score + GD + PI. Minimum 50% in graduation."
+        },
+        {
+            "question": "What is CAT cutoff for MBA?",
+            "answer": "60-70 percentile. MAT cutoff: 600+."
+        },
+        {
+            "question": "Does JIIT have PhD programs?",
+            "answer": "Yes, in all engineering, science, and management disciplines."
+        },
+        {
+            "question": "What is PhD eligibility?",
+            "answer": "Master's with 55% aggregate. UGC-NET/JRF exempts entrance exam."
+        },
+        {
+            "question": "Is there age limit for BTech?",
+            "answer": "Born on or after October 1, 2002. 5 years relaxation for SC/ST/PwD."
+        },
+        {
+            "question": "Can I apply with improvement marks?",
+            "answer": "Yes, best of two attempts considered."
+        },
+        {
+            "question": "Is gap year allowed?",
+            "answer": "Yes, up to 3 years gap with explanation."
+        },
+        {
+            "question": "Do I need migration certificate?",
+            "answer": "Yes, for inter-state students from other boards."
+        },
+        {
+            "question": "Do I need TC?",
+            "answer": "Yes, Transfer Certificate from previous institution."
+        },
+        {
+            "question": "Is Aadhaar required?",
+            "answer": "Yes, for identity verification."
+        },
+        {
+            "question": "Does JIIT accept CUET?",
+            "answer": "Not for BTech. Only JEE Main is accepted for engineering."
+        },
+        {
+            "question": "Is there reservation?",
+            "answer": "Yes, as per government norms for SC/ST/OBC."
+        }
+    ],
+    "jiit_fee_structure": [{
+            "question": "What is the fee of JIIT?",
+            "answer": "Tuition fee: 2-2.5 lakh/year for BTech."
+        },
+        {
+            "question": "What is total BTech fee?",
+            "answer": "Around 10 lakhs for 4 years excluding hostel."
+        },
+        {
+            "question": "Is JIIT expensive?",
+            "answer": "Moderately expensive compared to other private colleges."
+        },
+        {
+            "question": "What is hostel fee?",
+            "answer": "INR 60,000 per semester."
+        },
+        {
+            "question": "What is mess fee?",
+            "answer": "INR 40,000 per semester."
+        },
+        {
+            "question": "What is fee for CSE?",
+            "answer": "INR 2.5 lakh/year."
+        },
+        {
+            "question": "What is fee for IT?",
+            "answer": "INR 2.3 lakh/year."
+        },
+        {
+            "question": "What is fee for ECE?",
+            "answer": "INR 2.2 lakh/year."
+        },
+        {
+            "question": "What is fee for Biotechnology?",
+            "answer": "INR 2 lakh/year."
+        },
+        {
+            "question": "What is fee for Civil?",
+            "answer": "INR 2.1 lakh/year."
+        },
+        {
+            "question": "What is fee for Mechanical?",
+            "answer": "INR 2.1 lakh/year."
+        },
+        {
+            "question": "What is semester fee breakdown?",
+            "answer": "Tuition: INR 1,25,000, Exam: INR 2,500, Library: INR 1,000, Lab: INR 2,500, Welfare: INR 1,000."
+        },
+        {
+            "question": "What is one-time admission fee?",
+            "answer": "INR 15,000 (registration, ID card, library card)."
+        },
+        {
+            "question": "What is caution deposit?",
+            "answer": "INR 10,000 (refundable)."
+        },
+        {
+            "question": "Can fees be paid in installments?",
+            "answer": "Yes, 50% at semester start, 50% before mid-semester exams."
+        },
+        {
+            "question": "What is late fee?",
+            "answer": "INR 500/week after due date. Up to INR 3,000 for 4 weeks."
+        },
+        {
+            "question": "Is fee refundable?",
+            "answer": "Yes, as per UGC guidelines. 100% before semester start minus processing."
+        },
+        {
+            "question": "Are scholarships available?",
+            "answer": "Yes, merit-based and need-based scholarships."
+        },
+        {
+            "question": "Does JIIT offer education loan?",
+            "answer": "Yes, MOUs with SBI, Bank of Baroda, HDFC Credila."
+        },
+        {
+            "question": "Is there fee concession for SC/ST?",
+            "answer": "Full tuition reimbursement from UP government."
+        },
+        {
+            "question": "Is there fee concession for EWS?",
+            "answer": "Up to 50% waiver for income < INR 3 LPA."
+        },
+        {
+            "question": "Can I pay via UPI?",
+            "answer": "Yes, Google Pay, PhonePe, Paytm accepted."
+        },
+        {
+            "question": "Can I pay via credit card?",
+            "answer": "Yes, Visa/MasterCard/RuPay accepted."
+        },
+        {
+            "question": "Is fee same for both campuses?",
+            "answer": "Yes, fees are generally similar."
+        },
+        {
+            "question": "Does fee increase every year?",
+            "answer": "Fee structure may change periodically by 5-10%."
+        },
+        {
+            "question": "What is MBA fee?",
+            "answer": "Approximately INR 3-4 lakh/year."
+        },
+        {
+            "question": "What is MTech fee?",
+            "answer": "Approximately INR 1.5-2 lakh/year."
+        },
+        {
+            "question": "What is MCA fee?",
+            "answer": "Approximately INR 1.5 lakh/year."
+        },
+        {
+            "question": "What is PhD fee?",
+            "answer": "INR 50,000/semester for first 4 semesters."
+        },
+        {
+            "question": "Is there transaction fee for online payment?",
+            "answer": "No, college bears the transaction charges."
+        },
+        {
+            "question": "How to get fee receipt?",
+            "answer": "Download from ERP portal after payment."
+        },
+        {
+            "question": "Is GST applicable on fees?",
+            "answer": "Yes, 18% GST applicable on certain components."
+        },
+        {
+            "question": "What is the fee for NRI students?",
+            "answer": "Payable in USD, approximately 2-3 times regular fee."
+        },
+        {
+            "question": "Is caution deposit refundable?",
+            "answer": "Yes, after course completion with no dues."
+        }
+    ],
+    "jiit_placement": [{
+            "question": "How are placements at JIIT?",
+            "answer": "Good placement records, especially for CSE and IT."
+        },
+        {
+            "question": "What is average package?",
+            "answer": "8.5 LPA overall. CSE: 12-15 LPA, IT: 9-11 LPA."
+        },
+        {
+            "question": "What is highest package?",
+            "answer": "42 LPA (off-campus), 28 LPA on-campus (Amazon)."
+        },
+        {
+            "question": "Which companies visit JIIT?",
+            "answer": "Amazon, Microsoft, Google, Oracle, Deloitte, TCS, Infosys, Accenture."
+        },
+        {
+            "question": "Is placement good for CSE?",
+            "answer": "Yes, 94% placement rate for CSE."
+        },
+        {
+            "question": "What is placement percentage?",
+            "answer": "CSE: 94%, IT: 90%, ECE: 78%, Overall: 82%."
+        },
+        {
+            "question": "Does JIIT have placement cell?",
+            "answer": "Yes, dedicated Training and Placement Cell."
+        },
+        {
+            "question": "What CGPA required for placement?",
+            "answer": "Minimum 7.0 for most companies. Top companies: 8.5+."
+        },
+        {
+            "question": "Does JIIT have internship support?",
+            "answer": "Yes, mandatory summer internship. Placement cell assists."
+        },
+        {
+            "question": "When do placements start?",
+            "answer": "July for final year students."
+        },
+        {
+            "question": "Do startups visit JIIT?",
+            "answer": "Yes, many startups recruit from JIIT."
+        },
+        {
+            "question": "Is off-campus placement common?",
+            "answer": "Yes, students also apply independently."
+        },
+        {
+            "question": "Do students get PPO?",
+            "answer": "Yes, 20-25% receive PPOs from internships."
+        },
+        {
+            "question": "What is average package for ECE?",
+            "answer": "6-7 LPA."
+        },
+        {
+            "question": "What is average package for Civil?",
+            "answer": "5-5.5 LPA."
+        },
+        {
+            "question": "What is average package for Mechanical?",
+            "answer": "5.5-6 LPA."
+        },
+        {
+            "question": "What is average package for Biotechnology?",
+            "answer": "5-6 LPA."
+        },
+        {
+            "question": "Does JIIT have international placements?",
+            "answer": "Limited, but students have been placed in USA, UK, Germany."
+        },
+        {
+            "question": "Do product companies visit?",
+            "answer": "Yes, Amazon, Microsoft, Google, Oracle, Adobe."
+        },
+        {
+            "question": "Do mass recruiters visit?",
+            "answer": "Yes, TCS, Infosys, Wipro, Accenture."
+        },
+        {
+            "question": "Does JIIT provide placement training?",
+            "answer": "Yes, aptitude, mock interviews, resume workshops."
+        },
+        {
+            "question": "What is role of placement cell?",
+            "answer": "Invite companies, coordinate drives, provide training."
+        },
+        {
+            "question": "How to prepare for placements?",
+            "answer": "Focus on DSA, projects, communication skills."
+        },
+        {
+            "question": "Do companies conduct coding tests?",
+            "answer": "Yes, online aptitude and coding tests."
+        },
+        {
+            "question": "Is attendance important for placements?",
+            "answer": "Yes, academics and attendance matter."
+        },
+        {
+            "question": "Does JIIT help with resume building?",
+            "answer": "Yes, workshops conducted."
+        },
+        {
+            "question": "Can I skip placements?",
+            "answer": "Yes, it's optional. Students can opt for higher studies."
+        },
+        {
+            "question": "Does JIIT have alumni network for placements?",
+            "answer": "Yes, strong alumni network helps with referrals."
+        },
+        {
+            "question": "What is the placement record for 2024?",
+            "answer": "82% overall placement with 450+ offers."
+        },
+        {
+            "question": "How many companies visited last year?",
+            "answer": "150+ companies visited JIIT for placements."
+        },
+        {
+            "question": "Does JIIT have a placement brochure?",
+            "answer": "Yes, available on placement cell website."
+        },
+        {
+            "question": "What is the median package?",
+            "answer": "7.5 LPA for BTech."
+        },
+        {
+            "question": "Do core companies visit for Civil?",
+            "answer": "Limited, mostly construction and infrastructure companies."
+        },
+        {
+            "question": "Do core companies visit for Mechanical?",
+            "answer": "Yes, manufacturing and automotive companies."
+        }
+    ],
+    "jiit_hostel": [{
+            "question": "Is hostel compulsory at JIIT?",
+            "answer": "🏠 Yes, hostel is compulsory for all first-year BTech students at JIIT Noida regardless of distance. From second year onwards, students can become day scholars with parent permission and local address proof. The hostel fee is INR 60,000 per semester, and mess fee is INR 40,000 per semester. Hostel facilities include 24/7 security, CCTV cameras, biometric entry, Wi-Fi (10GB/day), common rooms with indoor games, and mess with vegetarian (Jain option) and non-veg twice a week. Girls have a strict curfew of 7 PM, boys at 9 PM.",
+            "category": "jiit_hostel"
+        },
+        {
+            "question": "What is room sharing?",
+            "answer": "First year: Triple sharing. Second year: Double. Third/fourth: Single (subject to merit)."
+        },
+        {
+            "question": "Is AC available?",
+            "answer": "Centralized AC in some blocks, operated during specific hours."
+        },
+        {
+            "question": "Does hostel have Wi-Fi?",
+            "answer": "Yes, 100 Mbps fiber optic, 10GB/day limit."
+        },
+        {
+            "question": "What are hostel timings?",
+            "answer": "Girls hostel: Entry before 7 PM (strict curfew). Boys hostel: Entry before 9 PM. Late entry requires written permission from warden and parent consent."
+        },
+        {
+            "question": "Is hostel safe for girls?",
+            "answer": "Yes, female guards, CCTV, biometric entry."
+        },
+        {
+            "question": "Can parents visit hostel?",
+            "answer": "Yes, 10 AM to 6 PM. Overnight in guest room (INR 500/night)."
+        },
+        {
+            "question": "What is girls curfew?",
+            "answer": "7 PM strict. Overnight outing requires parent consent."
+        },
+        {
+            "question": "Is single room available?",
+            "answer": "Yes, for final year students based on merit (CGPA > 8.5)."
+        },
+        {
+            "question": "What is mess food quality?",
+            "answer": "Vegetarian with Jain option. Non-veg twice a week."
+        },
+        {
+            "question": "Is non-veg available?",
+            "answer": "Yes, chicken/egg served on Wednesday and Sunday."
+        },
+        {
+            "question": "Is laundry available?",
+            "answer": "Yes, washing machines and paid service available."
+        },
+        {
+            "question": "Is gym available?",
+            "answer": "Yes, common gym for hostel students."
+        },
+        {
+            "question": "What is hostel leave policy?",
+            "answer": "Weekend leave: No permission. Long leave: 3 days advance notice."
+        },
+        {
+            "question": "Can I change hostel room?",
+            "answer": "After first semester, with valid reason and INR 500 fee."
+        },
+        {
+            "question": "How many boys hostels?",
+            "answer": "3 boys hostels, capacity 450 each."
+        },
+        {
+            "question": "How many girls hostels?",
+            "answer": "3 girls hostels, capacity 400 each."
+        },
+        {
+            "question": "Does hostel have common room?",
+            "answer": "Yes, with TV, table tennis, carrom, chess."
+        },
+        {
+            "question": "Does hostel have study room?",
+            "answer": "Yes, 24/7 study rooms available."
+        },
+        {
+            "question": "Are visitors allowed in hostel?",
+            "answer": "Only parents allowed, no siblings or friends inside rooms."
+        },
+        {
+            "question": "Is there power backup?",
+            "answer": "Yes, generators for lights and fans."
+        },
+        {
+            "question": "Is hot water available?",
+            "answer": "Yes, solar water heaters in winter."
+        },
+        {
+            "question": "Is there water purifier?",
+            "answer": "Yes, RO water purifiers on each floor."
+        },
+        {
+            "question": "Are there recreational facilities?",
+            "answer": "Yes, TV room, indoor games, common lounge."
+        },
+        {
+            "question": "Is mess optional?",
+            "answer": "No, mess is mandatory for hostel students."
+        },
+        {
+            "question": "Can I cook in hostel?",
+            "answer": "No, cooking in rooms is prohibited. Common kitchen available."
+        },
+        {
+            "question": "What is AC timing?",
+            "answer": "Usually 9 PM to 6 AM during summer months."
+        },
+        {
+            "question": "Is there strict checking?",
+            "answer": "Yes, biometric attendance for entry/exit."
+        },
+        {
+            "question": "Are ragging complaints addressed?",
+            "answer": "Yes, anti-ragging committee with strict action."
+        },
+        {
+            "question": "What is the hostel fee for second year?",
+            "answer": "Same as first year: INR 60,000/semester."
+        },
+        {
+            "question": "Is hostel fee refundable?",
+            "answer": "Yes, as per college policy with deductions."
+        },
+        {
+            "question": "Do hostels have separate mess?",
+            "answer": "Yes, separate mess for boys and girls hostels."
+        }
+    ],
+    "jiit_courses": [{
+            "question": "What courses are offered?",
+            "answer": "BTech, MTech, MBA, MCA, BBA, BCA, BSc, MSc, PhD."
+        },
+        {
+            "question": "What BTech branches?",
+            "answer": "CSE, IT, ECE, Biotechnology, Civil, Mechanical."
+        },
+        {
+            "question": "Is CSE available?",
+            "answer": "Yes, with specializations in AI, ML, Data Science, Cyber Security."
+        },
+        {
+            "question": "Is IT available?",
+            "answer": "Yes, Information Technology with modern curriculum."
+        },
+        {
+            "question": "Is ECE available?",
+            "answer": "Yes, Electronics and Communication Engineering."
+        },
+        {
+            "question": "Does JIIT offer Biotechnology?",
+            "answer": "Yes, BTech and MTech in Biotechnology."
+        },
+        {
+            "question": "Does JIIT offer Civil?",
+            "answer": "Yes, Civil Engineering with structural specialization."
+        },
+        {
+            "question": "Does JIIT offer Mechanical?",
+            "answer": "Yes, Mechanical with thermal and design specializations."
+        },
+        {
+            "question": "What is duration of BTech?",
+            "answer": "4 years, 8 semesters."
+        },
+        {
+            "question": "Does JIIT offer MTech?",
+            "answer": "Yes, in CSE, ECE, Biotech, Civil, Mechanical."
+        },
+        {
+            "question": "Does JIIT offer MBA?",
+            "answer": "Yes, with specializations in Finance, Marketing, HR, Operations."
+        },
+        {
+            "question": "Does JIIT offer MCA?",
+            "answer": "Yes, 3-year MCA program."
+        },
+        {
+            "question": "Does JIIT offer BBA?",
+            "answer": "Yes, 3-year BBA program."
+        },
+        {
+            "question": "Does JIIT offer BCA?",
+            "answer": "Yes, 3-year BCA program."
+        },
+        {
+            "question": "Does JIIT offer BSc?",
+            "answer": "Yes, BSc in Biotechnology and Computer Science."
+        },
+        {
+            "question": "Does JIIT offer MSc?",
+            "answer": "Yes, MSc in Biotechnology, Physics, Chemistry, Mathematics."
+        },
+        {
+            "question": "Does JIIT offer PhD?",
+            "answer": "Yes, in all engineering, science, and management disciplines."
+        },
+        {
+            "question": "What are CSE specializations?",
+            "answer": "AI, ML, Data Science, Cyber Security, Cloud Computing, IoT, Blockchain."
+        },
+        {
+            "question": "Which branch is best?",
+            "answer": "CSE and IT have highest placements and packages."
+        },
+        {
+            "question": "Is coding important?",
+            "answer": "Yes, essential for CSE/IT students."
+        },
+        {
+            "question": "Does JIIT offer AI courses?",
+            "answer": "Yes, as part of CSE specialization."
+        },
+        {
+            "question": "Does JIIT offer Data Science?",
+            "answer": "Yes, as part of CSE curriculum."
+        },
+        {
+            "question": "Does JIIT offer Cyber Security?",
+            "answer": "Yes, as elective and specialization."
+        },
+        {
+            "question": "Is curriculum updated?",
+            "answer": "Yes, updated every 3 years with industry input."
+        },
+        {
+            "question": "Are projects included?",
+            "answer": "Yes, major and minor projects every year."
+        },
+        {
+            "question": "Is internship part of course?",
+            "answer": "Yes, mandatory 6-8 week internship after 2nd year."
+        },
+        {
+            "question": "Does JIIT focus on research?",
+            "answer": "Yes, PhD programs and research centers."
+        },
+        {
+            "question": "Are electives available?",
+            "answer": "Yes, students can choose electives from 5th semester."
+        },
+        {
+            "question": "Does JIIT have semester system?",
+            "answer": "Yes, two semesters per year."
+        },
+        {
+            "question": "Are online courses offered?",
+            "answer": "Yes, NPTEL and SWAYAM courses for extra credits."
+        },
+        {
+            "question": "Does JIIT have value-added courses?",
+            "answer": "Yes, certification courses in Python, Java, AWS, etc."
+        },
+        {
+            "question": "Does JIIT offer foreign language courses?",
+            "answer": "Yes, German, French, Japanese, Spanish as electives."
+        },
+        {
+            "question": "Is there a credit transfer system?",
+            "answer": "Yes, for MOOCs and exchange programs."
+        },
+        {
+            "question": "What is the credit requirement for BTech?",
+            "answer": "Minimum 160 credits for graduation."
+        },
+        {
+            "question": "Does JIIT have evening courses?",
+            "answer": "Yes, for working professionals in MTech programs."
+        }
+    ],
+    "jiit_attendance": [{
+            "question": "Is attendance strict?",
+            "answer": "Yes, JIIT is known for strict attendance rules."
+        },
+        {
+            "question": "What is attendance requirement?",
+            "answer": "Minimum 75% in each subject."
+        },
+        {
+            "question": "What happens if low attendance?",
+            "answer": "Below 75%: Warning. Below 70%: Parent meeting. Below 65%: Detained."
+        },
+        {
+            "question": "Does JIIT condone low attendance?",
+            "answer": "65-74%: Medical certificate + INR 2,000 fine. Below 65%: No condonation."
+        },
+        {
+            "question": "How to check attendance?",
+            "answer": "ERP portal → Academics → Attendance."
+        },
+        {
+            "question": "Is biometric attendance used?",
+            "answer": "Yes, fingerprint attendance for all classes."
+        },
+        {
+            "question": "Is proxy attendance allowed?",
+            "answer": "No, strict action against proxy."
+        },
+        {
+            "question": "Does medical leave count?",
+            "answer": "Up to 10 days condoned with hospital certificate."
+        },
+        {
+            "question": "Is attendance taken for labs?",
+            "answer": "Yes, separately for theory and practical."
+        },
+        {
+            "question": "What is attendance for exam eligibility?",
+            "answer": "75% mandatory to sit for semester exams."
+        },
+        {
+            "question": "Can attendance be improved?",
+            "answer": "Yes, by attending extra classes before exams."
+        },
+        {
+            "question": "Is online attendance taken?",
+            "answer": "During online classes, digital attendance is taken."
+        },
+        {
+            "question": "Do teachers mark attendance daily?",
+            "answer": "Yes, at the start of each class."
+        },
+        {
+            "question": "Is there attendance for events?",
+            "answer": "Some compulsory events may have attendance."
+        },
+        {
+            "question": "Can parents check attendance?",
+            "answer": "Yes, parent ERP portal access available."
+        }
+    ],
+    "jiit_security": [{
+            "question": "How is security at JIIT?",
+            "answer": "24/7 guards, CCTV, biometric entry, anti-ragging committee."
+        },
+        {
+            "question": "Is JIIT safe for girls?",
+            "answer": "Yes, JIIT is very safe for girls. The campus has separate girls' hostels with **female security guards**, CCTV cameras, strict curfew at 7 PM, anti-harassment committee, women's cell, and 24/7 security. Parents can also track via ERP portal."
+        },
+        {
+            "question": "Does JIIT have CCTV?",
+            "answer": "Yes, at all entry points, corridors, hostels, parking."
+        },
+        {
+            "question": "What is anti-ragging policy?",
+            "answer": "Zero tolerance. Expulsion and police complaint for ragging."
+        },
+        {
+            "question": "Is there women's cell?",
+            "answer": "Yes, contact: womenscell@jiit.ac.in, 0120-2400996."
+        },
+        {
+            "question": "Is there security in hostels?",
+            "answer": "Yes, 24/7 guards, biometric entry, CCTV."
+        },
+        {
+            "question": "What is the anti-ragging helpline?",
+            "answer": "0120-2400995 for reporting ragging incidents."
+        },
+        {
+            "question": "Does JIIT have POSH committee?",
+            "answer": "Yes, committee for prevention of sexual harassment."
+        },
+        {
+            "question": "Are there lady security guards?",
+            "answer": "Yes, for girls' hostel and women's areas."
+        },
+        {
+            "question": "Is there police verification?",
+            "answer": "Yes, required for hostel admission."
+        },
+        {
+            "question": "Is there fire safety equipment?",
+            "answer": "Yes, fire extinguishers and alarms on every floor."
+        },
+        {
+            "question": "Are there emergency exits?",
+            "answer": "Yes, marked emergency exits in all buildings."
+        },
+        {
+            "question": "Is there medical emergency protocol?",
+            "answer": "Yes, ambulance on call, tie-up with Fortis Hospital."
+        },
+        {
+            "question": "Does JIIT have a security control room?",
+            "answer": "Yes, 24/7 control room on campus."
+        },
+        {
+            "question": "Is identity card mandatory?",
+            "answer": "Yes, for entry to campus and hostels."
+        },
+        {
+            "question": "Are visitors allowed?",
+            "answer": "Yes, with valid ID and purpose of visit."
+        },
+        {
+            "question": "Is there vehicle checking?",
+            "answer": "Yes, random checks for vehicles entering campus."
+        },
+        {
+            "question": "Does JIIT have cyber security?",
+            "answer": "Yes, IT department monitors network security."
+        },
+        {
+            "question": "Is there a complaint box?",
+            "answer": "Yes, for anonymous complaints in each building."
+        },
+        {
+            "question": "Is there a grievance cell?",
+            "answer": "Yes, for student complaints and grievances."
+        }
+    ],
+    "jiit_exams": [{
+            "question": "How are exams conducted at JIIT?",
+            "answer": "Exams at JIIT are conducted in three phases: T1, T2, and T3 (final semester exam)."
+        },
+        {
+            "question": "What is the marking scheme for JIIT exams?",
+            "answer": "T1 is for 20 marks, T2 is for 20 marks, and T3 (final exam) is for 35 marks, making a total of 75 marks."
+        },
+        {
+            "question": "What is the minimum passing marks in JIIT?",
+            "answer": "Students must score at least 15 marks out of 75 to pass a subject."
+        },
+        {
+            "question": "What is T1 exam in JIIT?",
+            "answer": "T1 is the first internal exam conducted for 20 marks."
+        },
+        {
+            "question": "What is T2 exam in JIIT?",
+            "answer": "T2 is the second internal exam conducted for 20 marks."
+        },
+        {
+            "question": "What is T3 exam in JIIT?",
+            "answer": "T3 is the final semester exam conducted for 35 marks."
+        },
+        {
+            "question": "Are there lab evaluations at JIIT?",
+            "answer": "Yes, there are two lab evaluations conducted for practical subjects."
+        },
+        {
+            "question": "Are there viva exams at JIIT?",
+            "answer": "Yes, there are two lab viva examinations conducted as part of internal assessment."
+        },
+        {
+            "question": "Are projects part of JIIT evaluation?",
+            "answer": "Yes, students are assigned multiple projects in different subjects as part of their overall evaluation."
+        },
+        {
+            "question": "Is passing only based on theory exams at JIIT?",
+            "answer": "No, passing also depends on lab evaluations, viva, and project work along with theory exams."
+        }
+    ],
+    "jiit_scholarships": [{
+            "question": "Are scholarships available?",
+            "answer": "Yes, merit and need-based scholarships."
+        },
+        {
+            "question": "Does JIIT give JEE rank scholarship?",
+            "answer": "Yes, rank < 50,000: 25% waiver, < 25,000: 50% waiver."
+        },
+        {
+            "question": "Does JIIT have sports scholarship?",
+            "answer": "Yes, international: 100%, national: 75%, state: 50%."
+        },
+        {
+            "question": "What is merit scholarship?",
+            "answer": "Top 5% of each branch: 50% tuition waiver."
+        },
+        {
+            "question": "Is there single girl child scholarship?",
+            "answer": "Yes, 25% tuition waiver."
+        },
+        {
+            "question": "Is there PwD scholarship?",
+            "answer": "Yes, 50% waiver for 40%+ disability."
+        },
+        {
+            "question": "What is need-based scholarship?",
+            "answer": "Up to 50% waiver for family income < INR 3 LPA."
+        },
+        {
+            "question": "How to apply for scholarship?",
+            "answer": "Online through ERP portal after admission."
+        },
+        {
+            "question": "When is scholarship deadline?",
+            "answer": "August 31st for first semester."
+        },
+        {
+            "question": "What documents for scholarship?",
+            "answer": "Income certificate, previous marksheets, category certificate."
+        },
+        {
+            "question": "Is scholarship renewable?",
+            "answer": "Yes, need to maintain CGPA > 8.0 for renewal."
+        },
+        {
+            "question": "Do SC/ST get scholarship?",
+            "answer": "Yes, full tuition reimbursement from UP government."
+        },
+        {
+            "question": "Does JIIT offer tuition waiver?",
+            "answer": "Yes, for meritorious and economically weak students."
+        },
+        {
+            "question": "Is there scholarship for minority?",
+            "answer": "Yes, through government portals."
+        },
+        {
+            "question": "Is there scholarship for defense personnel?",
+            "answer": "Yes, for wards of defense personnel."
+        },
+        {
+            "question": "Can I get multiple scholarships?",
+            "answer": "No, only one scholarship can be availed."
+        },
+        {
+            "question": "Is scholarship given in cash?",
+            "answer": "No, adjusted in tuition fee."
+        },
+        {
+            "question": "Does JIIT have loan scholarships?",
+            "answer": "No, but has MOU for education loans."
+        },
+        {
+            "question": "Is there scholarship for research?",
+            "answer": "Yes, for PhD students through government fellowships."
+        },
+        {
+            "question": "Does JIIT have teaching assistantship?",
+            "answer": "Yes, for MTech and PhD students."
+        }
+    ],
+    "jiit_internships": [{
+            "question": "Is internship compulsory?",
+            "answer": "Yes, 6-8 weeks after 2nd year."
+        },
+        {
+            "question": "Does JIIT provide internship?",
+            "answer": "Yes, T&P cell helps with 100+ partner companies."
+        },
+        {
+            "question": "What is average stipend?",
+            "answer": "CSE/IT: INR 25,000-40,000/month, ECE: INR 15,000-25,000/month."
+        },
+        {
+            "question": "Which companies offer internships?",
+            "answer": "Amazon, Microsoft, Google, Goldman Sachs, Deloitte."
+        },
+        {
+            "question": "What is PPO rate?",
+            "answer": "20-25% get Pre-Placement Offers."
+        },
+        {
+            "question": "Can I do internship abroad?",
+            "answer": "Yes, through JIIT international relations office."
+        },
+        {
+            "question": "Is virtual internship allowed?",
+            "answer": "Yes, for reputed companies."
+        },
+        {
+            "question": "What is internship duration?",
+            "answer": "Minimum 6 weeks, maximum 8 weeks."
+        },
+        {
+            "question": "Can I do internship in winter?",
+            "answer": "Yes, optional winter internship (2-3 weeks)."
+        },
+        {
+            "question": "What is internship report?",
+            "answer": "20-30 page report submitted after completion."
+        },
+        {
+            "question": "Is internship evaluated?",
+            "answer": "Yes, 100 marks in 5th semester."
+        },
+        {
+            "question": "Can first year students do internship?",
+            "answer": "Yes, optional, but not compulsory."
+        },
+        {
+            "question": "Does JIIT have international internship MOU?",
+            "answer": "Yes, with Germany, Singapore, Japan universities."
+        },
+        {
+            "question": "What is internship stipend for CSE?",
+            "answer": "25,000-40,000 per month average."
+        },
+        {
+            "question": "What is internship stipend for ECE?",
+            "answer": "INR 15,000-25,000 per month."
+        },
+        {
+            "question": "Can I do internship in family business?",
+            "answer": "Yes, with prior approval from HOD."
+        },
+        {
+            "question": "What happens if I don't complete internship?",
+            "answer": "Degree delayed by one semester."
+        },
+        {
+            "question": "Is internship paid?",
+            "answer": "60-70% internships are paid."
+        },
+        {
+            "question": "What documents needed for internship?",
+            "answer": "Offer letter, parent consent, NOC from HOD."
+        },
+        {
+            "question": "Can I change internship company?",
+            "answer": "No, after accepting offer through placement cell."
+        }
+    ],
+    "jiit_erp": [{
+            "question": "What is JIIT ERP?",
+            "answer": "Student portal for attendance, marks, fees, schedules."
+        },
+        {
+            "question": "How to login to ERP?",
+            "answer": "Username: Enrollment number. Password: DOB in DDMMYYYY format."
+        },
+        {
+            "question": "How to check results?",
+            "answer": "Login → Academics → Exam Results."
+        },
+        {
+            "question": "How to pay fees on ERP?",
+            "answer": "Login → Fee Portal → Select semester → Pay."
+        },
+        {
+            "question": "How to check attendance?",
+            "answer": "Login → Academics → Attendance."
+        },
+        {
+            "question": "Can I download study material?",
+            "answer": "Yes, under Academics → Study Material."
+        },
+        {
+            "question": "What to do if ERP not working?",
+            "answer": "Contact IT helpdesk: erphelp@jiit.ac.in."
+        },
+        {
+            "question": "Is there ERP mobile app?",
+            "answer": "Yes, available for Android and iOS."
+        },
+        {
+            "question": "Can parents access ERP?",
+            "answer": "Yes, parent portal with separate login."
+        },
+        {
+            "question": "How to change ERP password?",
+            "answer": "Login → Profile → Change Password."
+        },
+        {
+            "question": "Can I get timetables on ERP?",
+            "answer": "Yes, under Academics → Timetable."
+        },
+        {
+            "question": "Are notices posted on ERP?",
+            "answer": "Yes, all official notices on ERP portal."
+        },
+        {
+            "question": "Can I apply for certificates online?",
+            "answer": "Yes, through student services section."
+        },
+        {
+            "question": "Is ERP mandatory?",
+            "answer": "Yes, for all academic activities."
+        },
+        {
+            "question": "Can I check exam schedule on ERP?",
+            "answer": "Yes, under Exams → Schedule."
+        }
+    ],
+    "jiit_contact": [{
+            "question": "What is the admission office contact number?",
+            "answer": "Admission Office: 0120-2400973, 0120-2400974"
+        },
+        {
+            "question": "What is the registry office contact number?",
+            "answer": "Registry Office: 0120-2400986, 0120-2400987"
+        },
+        {
+            "question": "What is JIIT contact number?",
+            "answer": "Admission: 0120-2400973. Registry: 0120-2400986."
+        },
+        {
+            "question": "What is JIIT email?",
+            "answer": "admissions@jiit.ac.in, info@jiit.ac.in."
+        },
+        {
+            "question": "What is JIIT website?",
+            "answer": "www.jiit.ac.in, admissions.jiit.ac.in, erp.jiit.ac.in."
+        },
+        {
+            "question": "What is placement cell contact?",
+            "answer": "placement@jiit.ac.in, 0120-2400991."
+        },
+        {
+            "question": "What is hostel office contact?",
+            "answer": "hostel@jiit.ac.in, 0120-2400988."
+        },
+        {
+            "question": "What is parent helpline?",
+            "answer": "0120-2400992, parents@jiit.ac.in."
+        },
+        {
+            "question": "What is women's cell contact?",
+            "answer": "womenscell@jiit.ac.in, 0120-2400996."
+        },
+        {
+            "question": "What is anti-ragging helpline?",
+            "answer": "0120-2400995."
+        },
+        {
+            "question": "What is IT helpdesk?",
+            "answer": "erphelp@jiit.ac.in, 0120-2400987."
+        },
+        {
+            "question": "What is library contact?",
+            "answer": "library@jiit.ac.in, 0120-2400985."
+        },
+        {
+            "question": "What is the fax number?",
+            "answer": "0120-2400984."
+        },
+        {
+            "question": "What is the official address?",
+            "answer": "A-10, Sector-62, Noida, UP - 201309."
+        },
+        {
+            "question": "What are office timings?",
+            "answer": "9:30 AM to 5:00 PM, Monday to Saturday."
+        }
+    ],
+    "jiit_uniform": [{
+            "question": "What is the uniform for engineering students at JIIT?",
+            "answer": "Light blue shirt with navy blue pants."
+        },
+        {
+            "question": "What is the uniform for BBA students at JIIT?",
+            "answer": "Dark blue shirt with black pants."
+        },
+        {
+            "question": "Is wearing a tie compulsory at JIIT?",
+            "answer": "Yes, tie is part of the official uniform and should be worn."
+        },
+        {
+            "question": "Is blazer included in JIIT uniform?",
+            "answer": "Yes, blazer is part of the uniform and is expected when required."
+        },
+        {
+            "question": "Is sweater allowed in JIIT uniform?",
+            "answer": "Yes, sweater is included as part of the uniform."
+        },
+        {
+            "question": "When should students start wearing the uniform?",
+            "answer": "Uniform must be worn daily after it has been issued to the student."
+        },
+        {
+            "question": "Can students wear slippers in JIIT?",
+            "answer": "No, slippers are not allowed."
+        },
+        {
+            "question": "Are crocs allowed in JIIT?",
+            "answer": "No, crocs are not allowed."
+        },
+        {
+            "question": "Are sandals allowed in JIIT?",
+            "answer": "No, sandals are not allowed."
+        },
+        {
+            "question": "What footwear is allowed in JIIT?",
+            "answer": "Students must wear proper shoes at all times."
+        },
+        {
+            "question": "Is smoking allowed in JIIT?",
+            "answer": "No, smoking is strictly prohibited."
+        },
+        {
+            "question": "Is drinking alcohol allowed in JIIT?",
+            "answer": "No, drinking is strictly prohibited."
+        },
+        {
+            "question": "Is vaping allowed in JIIT?",
+            "answer": "No, vaping is strictly prohibited."
+        },
+        {
+            "question": "What are the rules about ragging in JIIT?",
+            "answer": "Ragging laws are very strict and strictly enforced."
+        },
+        {
+            "question": "What happens if someone is involved in ragging?",
+            "answer": "Even a minor complaint can lead to suspension or rustication from the institute."
+        }
+    ],
+    "jiit_vacation_policy": [{
+            "question": "What vacations are given during Holi and Diwali at JIIT?",
+            "answer": "JIIT provides approximately one week of vacation during both Holi and Diwali."
+        },
+        {
+            "question": "Can students stay in hostel during Holi or Diwali vacations?",
+            "answer": "No, students are encouraged to go home during these vacations, and staying on campus is generally not allowed, especially during Holi."
+        },
+        {
+            "question": "What vacation is given after odd semesters at JIIT?",
+            "answer": "After odd semesters (1st, 3rd, 5th, 7th), students receive a vacation of approximately 20 to 25 days."
+        },
+        {
+            "question": "What vacation is given after even semesters at JIIT?",
+            "answer": "After even semesters (2nd, 4th, 6th, 8th), students receive a longer vacation of approximately 60 to 65 days."
+        },
+        {
+            "question": "Is the long vacation considered the end of the academic year?",
+            "answer": "Yes, the vacation after even semesters marks the end of the academic year (1st, 2nd, 3rd, or 4th year)."
+        },
+        {
+            "question": "Are internships encouraged during vacations at JIIT?",
+            "answer": "Yes, students are encouraged to do internships during vacation periods."
+        },
+        {
+            "question": "Does JIIT provide internships to students?",
+            "answer": "Yes, JIIT provides internship opportunities through official communication such as emails."
+        },
+        {
+            "question": "Are paid internships available at JIIT?",
+            "answer": "Paid internships are generally available for third-year students."
+        },
+        {
+            "question": "What kind of internships are available for first and second year students?",
+            "answer": "First and second year students usually get on-campus internships focused on skill development and preparation."
+        },
+        {
+            "question": "Can students do off-campus internships at JIIT?",
+            "answer": "Yes, students can pursue off-campus internships."
+        },
+        {
+            "question": "Does JIIT provide NOC for internships?",
+            "answer": "Yes, JIIT provides a No Objection Certificate (NOC) for students pursuing off-campus internships, especially in first, second, and third year."
+        }
+    ],
+    "jiit_workday": [{
+            "question": "What is the daily schedule for first and second year students at JIIT?",
+            "answer": "First and second year students generally have classes from 9:00 AM to 5:00 PM, although classes may sometimes end earlier."
+        },
+        {
+            "question": "What is the weekly schedule for first and second year students at JIIT?",
+            "answer": "They have a six-day week with no second or fourth Saturday off."
+        },
+        {
+            "question": "What are Saturday timings for first and second year students at JIIT?",
+            "answer": "On Saturdays, classes are held from 9:00 AM to 1:00 PM."
+        },
+        {
+            "question": "What is the daily schedule for third and fourth year students at JIIT?",
+            "answer": "Third and fourth year students usually have classes from 8:00 AM to 4:00 PM, with classes often starting earlier and ending earlier."
+        },
+        {
+            "question": "What is the weekly schedule for third and fourth year students at JIIT?",
+            "answer": "They also follow a six-day week with no Saturday off."
+        },
+        {
+            "question": "What are Saturday timings for third and fourth year students at JIIT?",
+            "answer": "On Saturdays, classes are held from 8:00 AM to 1:00 PM."
+        },
+        {
+            "question": "Do students get Saturdays off at JIIT?",
+            "answer": "No, students do not get Saturdays off. Saturdays are working days with half-day classes."
+        },
+        {
+            "question": "Are JIIT class timings fixed every day?",
+            "answer": "No, class timings may vary slightly depending on the schedule, and classes may end earlier on some days."
+        }
+    ],
+    "jiit_requirements": [{
+            "question": "What is the most important thing students must carry daily at JIIT?",
+            "answer": "The most important item is the student ID card, which must be carried at all times."
+        },
+        {
+            "question": "Do new students get a permanent ID card immediately at JIIT?",
+            "answer": "No, new students are initially given a temporary ID card until the permanent one is issued around September or October."
+        },
+        {
+            "question": "Why is the ID card important at JIIT?",
+            "answer": "The ID card is required to enter the college campus and is mandatory for appearing in examinations."
+        },
+        {
+            "question": "What happens if a student forgets their ID card at JIIT?",
+            "answer": "Without an ID card, a student may not be allowed to enter the campus and may also be denied permission to take exams."
+        },
+        {
+            "question": "How should students handle their ID card at JIIT?",
+            "answer": "Students should take proper care of their ID card and keep it safe, as it is an essential document for daily college activities."
+        },
+        {
+            "question": "Is the permanent ID card important at JIIT?",
+            "answer": "Yes, the permanent ID card must be handled carefully and kept safe, as it is required throughout the academic duration."
+        }
+    ],
+    "jiit_minor": [{
+            "question": "What is a minor project at JIIT?",
+            "answer": "A minor project is a subject in the curriculum where students work in a group to develop a project under the guidance of a faculty member."
+        },
+        {
+            "question": "When are minor projects conducted at JIIT?",
+            "answer": "Minor projects are conducted in the third year. Minor 1 is done in the first semester, and Minor 2 is done in the second semester."
+        },
+        {
+            "question": "Are Minor 1 and Minor 2 the same project at JIIT?",
+            "answer": "No, Minor 1 and Minor 2 are two separate projects carried out in different semesters."
+        },
+        {
+            "question": "How are groups formed for minor projects at JIIT?",
+            "answer": "Groups are formed with three members who must belong to the same branch and same campus, but can be from different batches."
+        },
+        {
+            "question": "Can students from different branches form a minor project group at JIIT?",
+            "answer": "No, students must be from the same branch to form a group."
+        },
+        {
+            "question": "Can students from different batches form a minor project group at JIIT?",
+            "answer": "Yes, students from different batches of the same branch and campus can form a group."
+        },
+        {
+            "question": "Who guides the minor project at JIIT?",
+            "answer": "Minor projects are conducted under the supervision of a faculty member or teacher."
+        },
+        {
+            "question": "What deliverables are required for minor projects at JIIT?",
+            "answer": "Students must create a project, submit reports, prepare a presentation (PPT), and provide references to the evaluation panel."
+        },
+        {
+            "question": "Are there viva exams for minor projects at JIIT?",
+            "answer": "Yes, each minor project (Minor 1 and Minor 2) has a separate viva examination."
+        },
+        {
+            "question": "How many reports are required for minor projects at JIIT?",
+            "answer": "Students must submit separate reports for both Minor 1 and Minor 2."
+        },
+        {
+            "question": "Is presentation required for minor projects at JIIT?",
+            "answer": "Yes, students must prepare and present a PPT during the viva."
+        },
+        {
+            "question": "Is uniform required during minor project evaluation at JIIT?",
+            "answer": "Yes, students must wear proper uniform during viva and evaluation."
+        },
+        {
+            "question": "How important are minor projects at JIIT?",
+            "answer": "Minor projects carry significant weight in evaluation and scoring well is very important."
+        },
+        {
+            "question": "How many credits do minor projects carry at JIIT?",
+            "answer": "Minor projects carry 2 credits."
+        }
+    ],
+    "jiit_sector_128": [{
+            "question": "What is JIIT Sector 128 campus?",
+            "answer": "JIIT Sector 128 is an extension campus of JIIT Sector 62 in Noida."
+        },
+        {
+            "question": "What was JIIT Sector 128 before becoming a college?",
+            "answer": "The campus was originally Jaypee Public School before being converted into a college."
+        },
+        {
+            "question": "Where is JIIT Sector 128 located?",
+            "answer": "JIIT Sector 128 is located in Sector 128, Noida, inside Jaypee Wish Town."
+        },
+        {
+            "question": "What is the nearest metro station to JIIT Sector 128?",
+            "answer": "The nearest metro stations are Botanical Garden and Okhla Bird Sanctuary."
+        },
+        {
+            "question": "How far is JIIT Sector 128 from the nearest metro station?",
+            "answer": "The campus is approximately 5 to 7 km away from the nearest metro stations."
+        },
+        {
+            "question": "How can students reach JIIT Sector 128 from the metro station?",
+            "answer": "Students can take an auto or cab from the metro station to reach the campus."
+        },
+        {
+            "question": "Are rules different at JIIT Sector 128 compared to Sector 62?",
+            "answer": "No, rules such as uniform, attendance, and academic structure are mostly the same as Sector 62."
+        },
+        {
+            "question": "Are teachers different at JIIT Sector 128?",
+            "answer": "Most teachers are the same, but sometimes new teachers are assigned, especially for hostel students."
+        },
+        {
+            "question": "Is there a mess facility at JIIT Sector 128?",
+            "answer": "Yes, a mess facility is available for students."
+        },
+        {
+            "question": "How can students access the mess at JIIT Sector 128?",
+            "answer": "Students need to show their ID card to enter and use the mess facility."
+        },
+        {
+            "question": "Can day scholars use the mess at JIIT Sector 128?",
+            "answer": "Yes, day scholars can also use the mess facility."
+        },
+        {
+            "question": "What is the cost for day scholars to eat in the hostel mess at JIIT Sector 128?",
+            "answer": "Day scholars need to pay approximately ₹80 per meal to use the mess."
+        }
+    ]
+}

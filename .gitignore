@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv310/
+.venv/
+env/
+ENV/
+chatbot1/
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+faiss_index/
+models/
+logs/
+*.log
+data/unknown_questions.json
+
+# Database backups
+data/backup/
+*.bak
+
+# AI / ML
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
